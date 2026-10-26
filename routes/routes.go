@@ -37,6 +37,7 @@ func SetupRoutes(r *gin.Engine) {
 		SetupStockOpnameFlowRoutes(v1)
 		SetupReportRoutes(v1)
 		SetupDashboardRoutes(v1)
+		SetupAppReleaseRoutes(v1)
 	}
 
 	// Health check endpoint (no auth required)
